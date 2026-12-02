@@ -5,4 +5,4 @@ runs/
 *.pth
 .ipynb_checkpoints/
 __pycache__/
-results/label_check/
+results
